@@ -1,0 +1,13 @@
+case_id,contract_name,requester_name,requester_email,doc_id,doc_type,signed_by_client,signed_by_company,doc_url,case_url
+C-1001,Service order IP-40001 · Example Corp 1,Laura Gomez,laura.gomez@example.com,DOC-00000001,Contract,false,true,https://crm.example.com/doc/1,https://approvals.example.com/case/1001
+C-1002,Service order ETH-40002 · Example Corp 2,Irene Navas,irene.navas@example.com,,Contract,true,true,,https://approvals.example.com/case/1002
+C-1003,Service order CAP-40003 · Example Corp 3,Irene Navas,irene.navas@example.com,DOC-00000003,Contract,false,true,https://crm.example.com/doc/3,https://approvals.example.com/case/1003
+C-1004,Service order CAP-40004 · Example Corp 4,Laura Gomez,laura.gomez@example.com,DOC-00000004,Contract,true,true,https://crm.example.com/doc/4,https://approvals.example.com/case/1004
+C-1005,Service order CAP-40005 · Example Corp 5,Laura Gomez,laura.gomez@example.com,DOC-00000005,Contract,false,true,https://crm.example.com/doc/5,https://approvals.example.com/case/1005
+C-1006,Service order CAP-40006 · Example Corp 6,Pablo Serra,pablo.serra@example.com,DOC-00000006,Contract,false,false,https://crm.example.com/doc/6,https://approvals.example.com/case/1006
+C-1007,Service order ETH-40007 · Example Corp 7,Irene Navas,irene.navas@example.com,DOC-00000007,Contract,false,true,https://crm.example.com/doc/7,https://approvals.example.com/case/1007
+C-1008,Service order IP-40008 · Example Corp 8,Laura Gomez,laura.gomez@example.com,,Contract,false,false,,https://approvals.example.com/case/1008
+C-1009,Service order ETH-40009 · Example Corp 9,Pablo Serra,pablo.serra@example.com,DOC-00000009,Other document,false,false,https://crm.example.com/doc/9,https://approvals.example.com/case/1009
+C-1010,Service order ETH-40010 · Example Corp 10,Irene Navas,irene.navas@example.com,DOC-00000010,Other document,true,false,https://crm.example.com/doc/10,https://approvals.example.com/case/1010
+C-1011,Service order IP-40011 · Example Corp 11,Irene Navas,irene.navas@example.com,DOC-00000011,Other document,false,true,https://crm.example.com/doc/11,https://approvals.example.com/case/1011
+C-1012,Service order CAP-40012 · Example Corp 12,Irene Navas,irene.navas@example.com,DOC-00000012,Other document,false,false,https://crm.example.com/doc/12,https://approvals.example.com/case/1012
